@@ -1,0 +1,211 @@
+/* ==========================================================================
+   Director — дизайн-токены (светлая тема)
+   Цвета заданы в oklch(L% C H); HEX указан первой строкой как резервное
+   значение для браузеров без поддержки oklch(). В компонентах цвета
+   используются только через var(--color-*).
+   ========================================================================== */
+
+:root {
+  /* ---------- Поверхности (нейтральные, C ≤ 0.008) ---------- */
+  --color-bg: #f7f8fb;
+  --color-bg: oklch(98% 0.004 264);
+  --color-surface: #ffffff;
+  --color-surface: oklch(100% 0 0);
+  --color-surface-soft: #eef0f5;
+  --color-surface-soft: oklch(95.5% 0.007 264);
+  --color-surface-soft-hover: #dfe3eb;
+  --color-surface-soft-hover: oklch(91.5% 0.012 264);
+  --color-surface-soft-pressed: #d4d9e3;
+  --color-surface-soft-pressed: oklch(88.5% 0.014 264);
+  --color-field: #edeff3;
+  --color-field: oklch(95.2% 0.006 264);
+  --color-field-hover: #e7eaef;
+  --color-field-hover: oklch(93.5% 0.008 264);
+
+  /* ---------- Текст ---------- */
+  --color-ink: #11161f;
+  --color-ink: oklch(20% 0.02 264);
+  --color-ink-secondary: #4c535f;
+  --color-ink-secondary: oklch(44% 0.022 264);
+  --color-ink-muted: #636975;
+  --color-ink-muted: oklch(52% 0.02 264);
+  --color-ink-placeholder: #878c96;
+  --color-ink-placeholder: oklch(64% 0.016 264);
+  --color-ink-inverse: #ffffff;
+  --color-ink-inverse: oklch(100% 0 0);
+
+  /* ---------- Акцент (ультрамарин) ---------- */
+  --color-accent: #1045d9;
+  --color-accent: oklch(47% 0.23 264);
+  --color-accent-hover: #0023e0;
+  --color-accent-hover: oklch(43% 0.27 264);
+  --color-accent-pressed: #0020c2;
+  --color-accent-pressed: oklch(39% 0.24 264);
+  --color-accent-soft: #e3efff;
+  --color-accent-soft: oklch(95% 0.035 264);
+  --color-accent-soft-hover: #d2e3ff;
+  --color-accent-soft-hover: oklch(91.5% 0.05 264);
+  --color-accent-ink: #052daa;
+  --color-accent-ink: oklch(38% 0.2 264);
+
+  /* ---------- Позитив ---------- */
+  --color-positive: #006e2f;
+  --color-positive: oklch(46% 0.15 155);
+  --color-positive-hover: #00651b;
+  --color-positive-hover: oklch(42% 0.17 155);
+  --color-positive-pressed: #005718;
+  --color-positive-pressed: oklch(38% 0.15 155);
+  --color-positive-soft: #daf7e3;
+  --color-positive-soft: oklch(95% 0.04 155);
+  --color-positive-soft-hover: #c7eed3;
+  --color-positive-soft-hover: oklch(91.5% 0.055 155);
+  --color-positive-ink: #005024;
+  --color-positive-ink: oklch(37% 0.11 155);
+
+  /* ---------- Критично / ошибки ---------- */
+  --color-critical: #bb0015;
+  --color-critical: oklch(49% 0.21 25);
+  --color-critical-hover: #b60000;
+  --color-critical-hover: oklch(45% 0.24 25);
+  --color-critical-pressed: #9b0000;
+  --color-critical-pressed: oklch(41% 0.2 25);
+  --color-critical-soft: #ffe6e3;
+  --color-critical-soft: oklch(95% 0.035 25);
+  --color-critical-soft-hover: #ffd7d2;
+  --color-critical-soft-hover: oklch(91.5% 0.05 25);
+  --color-critical-ink: #8d000e;
+  --color-critical-ink: oklch(40% 0.17 25);
+
+  /* ---------- Предупреждение ---------- */
+  --color-warning: #aa5b00;
+  --color-warning: oklch(55% 0.16 70);
+  --color-warning-hover: #a34a00;
+  --color-warning-hover: oklch(51% 0.18 70);
+  --color-warning-pressed: #904300;
+  --color-warning-pressed: oklch(47% 0.16 70);
+  --color-warning-soft: #fcedcd;
+  --color-warning-soft: oklch(95% 0.045 85);
+  --color-warning-soft-hover: #f5e1b6;
+  --color-warning-soft-hover: oklch(91.5% 0.06 85);
+  --color-warning-ink: #693c00;
+  --color-warning-ink: oklch(40% 0.1 70);
+
+  /* ---------- Отключённые элементы ---------- */
+  --color-disabled-fill: #d7d9dc;
+  --color-disabled-fill: oklch(88.5% 0.005 264);
+  --color-disabled-ink: #6a6f77;
+  --color-disabled-ink: oklch(54% 0.014 264);
+
+  /* ---------- Служебные ---------- */
+  --color-focus: var(--color-accent);
+  --color-overlay: rgba(17, 22, 31, 0.45);
+  --color-overlay: oklch(20% 0.02 264 / 0.45);
+  --color-tooltip-bg: #11161f;
+  --color-tooltip-bg: oklch(20% 0.02 264);
+  --color-tooltip-ink: #ffffff;
+  --color-tooltip-ink: oklch(100% 0 0);
+  --color-switch-off: #b3b7c1;
+  --color-switch-off: oklch(78% 0.014 264);
+  --color-switch-off-hover: #a4abb9;
+  --color-switch-off-hover: oklch(74% 0.022 264);
+  --color-skeleton: #e7e9ee;
+  --color-skeleton: oklch(93.5% 0.006 264);
+  --color-skeleton-highlight: #f4f5f8;
+  --color-skeleton-highlight: oklch(97% 0.004 264);
+  --color-scrollbar: #c0c4cc;
+  --color-scrollbar: oklch(82% 0.012 264);
+
+  /* ---------- Графики ---------- */
+  --color-chart-1: var(--color-accent);
+  --color-chart-2: var(--color-positive);
+  --color-chart-3: #dd7d00;
+  --color-chart-3: oklch(68% 0.17 65);
+  --color-chart-4: #983ace;
+  --color-chart-4: oklch(55% 0.22 310);
+  --color-chart-base: #828690;
+  --color-chart-base: oklch(62% 0.015 264);
+  --color-chart-grid: #e4e6ea;
+  --color-chart-grid: oklch(92.5% 0.006 264);
+
+  /* ---------- Радиусы ---------- */
+  --radius-none: 0px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px;
+  --radius-control: var(--radius-md);
+
+  /* ---------- Типографика ---------- */
+  --font-family: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: 13px;
+  --text-xs-lh: 1.35;
+  --text-sm: 14px;
+  --text-sm-lh: 1.4;
+  --text-base: 16px;
+  --text-base-lh: 1.5;
+  --text-lg: 20px;
+  --text-lg-lh: 1.2;
+  --text-xl: 24px;
+  --text-xl-lh: 1.15;
+  --text-2xl: 32px;
+  --text-2xl-lh: 1.05;
+  --text-3xl: 44px;
+  --text-3xl-lh: 1;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---------- Шкала отступов (шаг 4px) ---------- */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ---------- Шкала высот элементов управления ---------- */
+  --control-l: 52px;
+  --control-m: 44px;
+  --control-s: 36px;
+  --control-xs: 24px;
+
+  /* ---------- Движение ---------- */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-base: 300ms;
+  --duration-fast: 150ms;
+  --duration-instant: 100ms;
+
+  /* ---------- Тени (только всплывающие и модальные элементы) ---------- */
+  --shadow-sm: 0 1px 2px rgba(17, 22, 31, 0.08), 0 6px 16px rgba(17, 22, 31, 0.08);
+  --shadow-sm: 0 1px 2px oklch(20% 0.02 264 / 0.08), 0 6px 16px oklch(20% 0.02 264 / 0.08);
+  --shadow-md: 0 2px 6px rgba(17, 22, 31, 0.08), 0 16px 40px rgba(17, 22, 31, 0.14);
+  --shadow-md: 0 2px 6px oklch(20% 0.02 264 / 0.08), 0 16px 40px oklch(20% 0.02 264 / 0.14);
+  --shadow-lg: 0 4px 12px rgba(17, 22, 31, 0.1), 0 32px 80px rgba(17, 22, 31, 0.24);
+  --shadow-lg: 0 4px 12px oklch(20% 0.02 264 / 0.1), 0 32px 80px oklch(20% 0.02 264 / 0.24);
+
+  /* ---------- Слои ---------- */
+  --z-header: 100;
+  --z-dropdown: 500;
+  --z-modal: 1000;
+  --z-toast: 1100;
+  --z-tooltip: 1200;
+
+  /* ---------- Каркас ---------- */
+  --container-max: 1240px;
+  --container-pad: clamp(16px, 4vw, 32px);
+  --header-height: 72px;
+}

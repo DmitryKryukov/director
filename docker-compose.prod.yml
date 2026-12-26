@@ -1,0 +1,89 @@
+# Director — production-окружение для сервера/VPS.
+# Подробная инструкция: docs/deployment.md
+#
+# Запуск:
+#   cp .env.example .env   # заполнить секреты и боевые настройки
+#   docker compose -f docker-compose.prod.yml up -d --build
+#
+# HTTPS: compose публикует только frontend на HTTP-порту (по умолчанию 80).
+# Reverse proxy (Caddy / Nginx / Traefik) ставится на хост ПЕРЕД frontend:
+#   интернет --443/80--> Caddy/Nginx (TLS) --> 127.0.0.1:${HTTP_PORT} --> frontend (nginx) --> backend:8000
+# Чтобы frontend не слушал внешний интерфейс, задайте в .env, например:
+#   HTTP_PORT=127.0.0.1:8080
+# и проксируйте HTTPS-домен на 127.0.0.1:8080 (примеры конфигов — в docs/deployment.md).
+#
+# Планировщик синхронизации работает внутри backend. Запускайте РОВНО ОДИН экземпляр
+# backend (не используйте --scale backend=2), иначе задачи будут дублироваться.
+name: director-prod
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-director}
+      POSTGRES_USER: ${POSTGRES_USER:-director}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}
+      TZ: Europe/Moscow
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    # Порт наружу НЕ публикуется: БД доступна только backend по внутренней сети compose
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-director} -d ${POSTGRES_DB:-director}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    logging: *default-logging
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      TIMEZONE: Europe/Moscow
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-director}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set in .env}@db:5432/${POSTGRES_DB:-director}
+    # Порт 8000 наружу не публикуется: доступ только через frontend (nginx) или изнутри сети
+    depends_on:
+      db:
+        condition: service_healthy
+    # CMD образа: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys, urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 45s
+    logging: *default-logging
+
+  frontend:
+    build:
+      context: ./frontend
+    restart: unless-stopped
+    ports:
+      # По умолчанию 80:80; можно задать HTTP_PORT=127.0.0.1:8080 при reverse proxy на хосте
+      - "${HTTP_PORT:-80}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging: *default-logging
+
+volumes:
+  pgdata:
+    # Постоянный том БД. Не удаляйте его (docker compose down -v удалит данные!).
+    # Бэкапы: scripts/backup.sh и cron, см. docs/deployment.md.

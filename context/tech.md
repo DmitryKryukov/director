@@ -11,12 +11,13 @@
 
 ## Стек и хостинг
 
-- Backend: Python (FastAPI).
-- БД: PostgreSQL.
-- Планировщик задач (конкретная реализация — на этапе проектирования).
-- Frontend: React + TypeScript.
-- Запуск: Docker на сервере/VPS заказчика.
-- Жёстких требований к стеку и хостингу нет.
+- Backend: Python 3.12 (FastAPI, SQLAlchemy 2, Alembic, psycopg 3, httpx, PyJWT, cryptography).
+- БД: PostgreSQL 16 (SQLite — fallback для локального демо и тестов).
+- Планировщик: собственный asyncio-планировщик в процессе uvicorn (один экземпляр backend; ежедневный запуск в 00:00 `Europe/Moscow`, `SCHEDULER_POLL_SECONDS=30`).
+- Frontend: React 18 + TypeScript + Vite, собственный UI-кит (без внешней библиотеки компонентов), графики на SVG.
+- Запуск: Docker Compose (`docker-compose.yml` — dev, `docker-compose.prod.yml` — prod: PostgreSQL + backend + nginx со статикой SPA и проксированием `/api/`, `/v1/`, `/health`, `/docs`, `/openapi.json`).
+- Демо-режим: `DEMO_MODE=true` — детерминированные данные за 2 года и имитация синхронизации без реальных доступов к API Яндекса.
+- Тесты: pytest (backend), vitest (frontend), Playwright E2E-спецификация; CI — GitHub Actions (ruff, pytest, eslint, tsc, vite build, vitest).
 
 ## Масштаб
 

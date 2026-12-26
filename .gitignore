@@ -1,1 +1,57 @@
+# macOS
 .DS_Store
+
+# Окружение и секреты
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage/
+coverage.xml
+
+# SQLite (локальный запуск без Docker)
+director.db
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Тесты frontend
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Бэкапы БД
+backups/
+*.sql.gz
+*.dump
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Логи
+*.log

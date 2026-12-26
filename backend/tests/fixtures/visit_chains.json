@@ -1,0 +1,58 @@
+[
+  {
+    "counter_id": 42,
+    "visitor_id": "visitor-1",
+    "visit_id": "1001",
+    "visit_time": "2026-01-10 10:00:00",
+    "source_name": "ad",
+    "source_engine": "Yandex Direct",
+    "campaign_ext": "111",
+    "utm_source": "yandex",
+    "utm_campaign": "111_весенняя",
+    "goals": ["111"],
+    "is_direct_visit": true,
+    "version": 1,
+    "sign": 1
+  },
+  {
+    "counter_id": 42,
+    "visitor_id": "visitor-1",
+    "visit_id": "1001",
+    "visit_time": "2026-01-10 10:00:00",
+    "source_name": "ad",
+    "source_engine": "Yandex Direct",
+    "campaign_ext": "111",
+    "utm_source": "yandex",
+    "utm_campaign": "111_весенняя",
+    "goals": ["111", "222"],
+    "is_direct_visit": true,
+    "version": 2,
+    "sign": 1
+  },
+  {
+    "counter_id": 42,
+    "visitor_id": "visitor-1",
+    "visit_id": "1002",
+    "visit_time": "2026-01-11T09:15:00+03:00",
+    "source_name": "organic",
+    "source_engine": "Google",
+    "utm_source": "google",
+    "utm_campaign": "",
+    "goals": [],
+    "version": 1,
+    "sign": 1
+  },
+  {
+    "counter_id": 42,
+    "visitor_id": "visitor-2",
+    "visit_id": "2001",
+    "visit_time": "2026-01-11 12:00:00",
+    "source_name": "ad",
+    "source_engine": "Yandex Direct",
+    "utm_source": "yandex",
+    "utm_campaign": "222_летняя",
+    "goals": ["222"],
+    "version": 1,
+    "sign": 1
+  }
+]

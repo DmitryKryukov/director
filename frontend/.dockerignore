@@ -1,0 +1,24 @@
+# Зависимости и результаты сборки (ставятся/собираются внутри образа)
+node_modules/
+dist/
+.vite/
+
+# Тесты и отчёты
+coverage/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+
+# Секреты и локальные env-файлы
+.env
+.env.*
+!.env.example
+
+# Служебные файлы
+.git
+.gitignore
+Dockerfile
+.dockerignore
+*.log
+*.md

@@ -1,0 +1,177 @@
+{
+  "significance": {
+    "default_threshold_pct": 20,
+    "default_min_base": {
+      "clicks": 100,
+      "visits": 100,
+      "impressions": 1000,
+      "cost": 1000,
+      "goal_visits": 5,
+      "goal_visitors": 5,
+      "revenue": 5000
+    },
+    "metrics": {
+      "cost": { "threshold_pct": 20, "min_base": { "cost": 3000 } },
+      "impressions": { "threshold_pct": 20, "min_base": { "impressions": 1000 } },
+      "clicks": { "threshold_pct": 20, "min_base": { "clicks": 100 } },
+      "ctr": { "threshold_pct": 15, "min_base": { "clicks": 100 } },
+      "cpc": { "threshold_pct": 15, "min_base": { "clicks": 100 } },
+      "visits": { "threshold_pct": 20, "min_base": { "visits": 100 } },
+      "bounce_rate": { "threshold_pct": 15, "min_base": { "visits": 100 } },
+      "depth": { "threshold_pct": 15, "min_base": { "visits": 100 } },
+      "avg_visit_duration": { "threshold_pct": 20, "min_base": { "visits": 100 } },
+      "goal_visitors": { "threshold_pct": 20, "min_base": { "goal_visitors": 5 } },
+      "goal_visits": { "threshold_pct": 20, "min_base": { "goal_visits": 5 } },
+      "cr": { "threshold_pct": 20, "min_base": { "visits": 100 } },
+      "cpa": { "threshold_pct": 20, "min_base": { "goal_visits": 5 } },
+      "revenue": { "threshold_pct": 20, "min_base": { "revenue": 5000 } },
+      "roas": { "threshold_pct": 20, "min_base": { "revenue": 5000 } }
+    }
+  },
+  "insights": {
+    "period_base": "previous_week",
+    "rules": [
+      {
+        "code": "zero_conversions",
+        "enabled": true,
+        "special": "zero_conversions",
+        "severity": "critical",
+        "min_spend": 3000,
+        "scope": ["account", "campaign"],
+        "title": "Расход без конверсий",
+        "explanation": "{entity}: за период {period} израсходовано {cost} при {clicks} кликах, но достижений целей нет. Это прямой риск потери бюджета.",
+        "recommendation": "Проверьте релевантность объявлений и посадочной страницы, корректность целей в Метрике и ставки по кампании."
+      },
+      {
+        "code": "cpa_growth",
+        "enabled": true,
+        "metric": "cpa",
+        "direction": "up",
+        "threshold_pct": 25,
+        "min_base": { "goal_visits": 5 },
+        "severity": "critical",
+        "scope": ["account", "campaign"],
+        "title": "CPA вырос на {pct}%",
+        "explanation": "{entity}: стоимость достижения цели за период {period} выросла с {cpa_base} до {cpa}, это на {pct}% выше базы ({base_period}). Расход {cost} при {goal_visits} достижениях целей.",
+        "recommendation": "Проверьте кампании с наибольшим ростом стоимости цели, качество трафика и ставки. Отключите или пересоберите слабые группы объявлений."
+      },
+      {
+        "code": "cpa_improvement",
+        "enabled": true,
+        "metric": "cpa",
+        "direction": "down",
+        "threshold_pct": 20,
+        "min_base": { "goal_visits": 5 },
+        "severity": "positive",
+        "scope": ["account", "campaign"],
+        "title": "CPA снизился на {pct}%",
+        "explanation": "{entity}: стоимость достижения цели за период {period} снизилась с {cpa_base} до {cpa} — на {pct}% к базе ({base_period}).",
+        "recommendation": "Закрепите результат: проверьте, какие связки объявлений и аудиторий дали снижение стоимости, и перенесите практику на другие кампании."
+      },
+      {
+        "code": "ctr_drop",
+        "enabled": true,
+        "metric": "ctr",
+        "direction": "down",
+        "threshold_pct": 20,
+        "min_base": { "clicks": 100 },
+        "severity": "warning",
+        "scope": ["account", "campaign"],
+        "title": "CTR упал на {pct}%",
+        "explanation": "{entity}: CTR за период {period} снизился с {ctr_base} до {ctr} при {impressions} показах и {clicks} кликах.",
+        "recommendation": "Обновите тексты и заголовки объявлений, проверьте соответствие запросам и позиции показов."
+      },
+      {
+        "code": "ctr_growth",
+        "enabled": true,
+        "metric": "ctr",
+        "direction": "up",
+        "threshold_pct": 25,
+        "min_base": { "clicks": 100 },
+        "severity": "positive",
+        "scope": ["account", "campaign"],
+        "title": "CTR вырос на {pct}%",
+        "explanation": "{entity}: CTR за период {period} вырос с {ctr_base} до {ctr} при {impressions} показах и {clicks} кликах.",
+        "recommendation": "Удачное объявление или аудитория: масштабируйте подход на похожие кампании и следите, чтобы рост CTR не сопровождался падением качества трафика."
+      },
+      {
+        "code": "traffic_drop",
+        "enabled": true,
+        "metric": "visits",
+        "direction": "down",
+        "threshold_pct": 25,
+        "min_base": { "visits": 100 },
+        "severity": "critical",
+        "scope": ["account", "campaign"],
+        "title": "Визиты упали на {pct}%",
+        "explanation": "{entity}: визиты за период {period} снизились с {visits_base} до {visits} — на {pct}% к базе ({base_period}). Клики: {clicks}, расход: {cost}.",
+        "recommendation": "Проверьте, не остановлены ли объявления, достаточно ли бюджета и корректна ли разметка UTM и авторазметка yclid."
+      },
+      {
+        "code": "traffic_growth",
+        "enabled": true,
+        "metric": "visits",
+        "direction": "up",
+        "threshold_pct": 30,
+        "min_base": { "visits": 100 },
+        "severity": "positive",
+        "scope": ["account", "campaign"],
+        "title": "Визиты выросли на {pct}%",
+        "explanation": "{entity}: визиты за период {period} выросли с {visits_base} до {visits} — на {pct}% к базе ({base_period}).",
+        "recommendation": "Проверьте, справляется ли сайт с выросшим трафиком, и оцените, растут ли конверсии пропорционально визитам."
+      },
+      {
+        "code": "cost_spike",
+        "enabled": true,
+        "metric": "cost",
+        "direction": "up",
+        "threshold_pct": 30,
+        "min_base": { "cost": 3000 },
+        "severity": "warning",
+        "scope": ["account", "campaign"],
+        "title": "Расход вырос на {pct}%",
+        "explanation": "{entity}: расход за период {period} вырос с {cost_base} до {cost} — на {pct}% к базе ({base_period}) при {clicks} кликах и {goal_visits} достижениях целей.",
+        "recommendation": "Сверьте рост расхода с конверсиями и выручкой: если они не растут пропорционально, проверьте ставки и недельные лимиты."
+      },
+      {
+        "code": "cpc_growth",
+        "enabled": true,
+        "metric": "cpc",
+        "direction": "up",
+        "threshold_pct": 25,
+        "min_base": { "clicks": 100 },
+        "severity": "warning",
+        "scope": ["account", "campaign"],
+        "title": "CPC вырос на {pct}%",
+        "explanation": "{entity}: цена клика за период {period} выросла с {cpc_base} до {cpc} — на {pct}% к базе ({base_period}).",
+        "recommendation": "Проверьте аукционную ситуацию по ключевым фразам и корректировки ставок по аудиториям и гео."
+      },
+      {
+        "code": "bounce_growth",
+        "enabled": true,
+        "metric": "bounce_rate",
+        "direction": "up",
+        "threshold_pct": 20,
+        "min_base": { "visits": 100 },
+        "severity": "warning",
+        "scope": ["account", "campaign"],
+        "title": "Отказы выросли на {pct}%",
+        "explanation": "{entity}: доля отказов за период {period} выросла с {bounce_rate_base} до {bounce_rate} при {visits} визитах.",
+        "recommendation": "Проверьте соответствие посадочной страницы объявлениям, скорость загрузки и релевантность трафика."
+      },
+      {
+        "code": "roas_drop",
+        "enabled": true,
+        "metric": "roas",
+        "direction": "down",
+        "threshold_pct": 25,
+        "min_base": { "revenue": 5000 },
+        "severity": "warning",
+        "scope": ["account", "campaign"],
+        "title": "ROAS снизился на {pct}%",
+        "explanation": "{entity}: ROAS за период {period} снизился с {roas_base} до {roas} при выручке {revenue} и расходе {cost}.",
+        "recommendation": "Оцените, какие цели и кампании приносят выручку, и перераспределите бюджет в пользу более окупаемых направлений."
+      }
+    ]
+  }
+}

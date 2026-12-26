@@ -1,0 +1,238 @@
+/* ==========================================================================
+   Витрина компонентов
+   ========================================================================== */
+
+.showcase {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.showcase-hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.showcase-hero .page-lead {
+  color: var(--color-ink-secondary);
+}
+
+.showcase-hero__eyebrow {
+  color: var(--color-accent-ink);
+}
+
+.showcase-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding-top: var(--space-1);
+}
+
+.showcase-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.showcase-section__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.showcase-section__num {
+  color: var(--color-accent-ink);
+}
+
+.showcase-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.showcase-block--lg {
+  gap: var(--space-6);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-5);
+  align-items: start;
+}
+
+.showcase-grid--cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  align-items: stretch;
+}
+
+.showcase-grid--charts {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.showcase-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 820px) {
+  .showcase-grid,
+  .showcase-grid--charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.showcase-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.showcase-row--gap3 {
+  gap: var(--space-3);
+}
+
+.showcase-row--start {
+  align-items: flex-start;
+}
+
+.showcase-caption {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+.showcase-panel-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.showcase-panel-card__title {
+  margin: 0;
+  font-size: var(--text-base);
+  line-height: var(--text-base-lh);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+/* Горизонтальная форма: поля и кнопка в одну строку, gap 4px, одна высота */
+.showcase-hform {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.showcase-hform__field {
+  flex: 0 1 220px;
+  width: auto;
+  max-width: 220px;
+  min-width: 170px;
+}
+
+.showcase-hform__select {
+  flex: 0 1 180px;
+  width: auto;
+  max-width: 180px;
+  min-width: 160px;
+}
+
+/* Баннер черновика (второй уровень плашки внутри карточки) */
+.showcase-draft {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-soft);
+}
+
+.showcase-draft__text {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--text-sm-lh);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+.showcase-draft__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.showcase-form-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+/* Ячейка кампании в таблице */
+.showcase-campaign {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.showcase-campaign__name {
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.showcase-table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+.showcase-table-toolbar__title {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: var(--text-lg-lh);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+/* Блок кода/подписи под компонентом */
+.showcase-swatch-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.showcase-skeleton-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.showcase-user-note {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.showcase-example {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-width: 0;
+}

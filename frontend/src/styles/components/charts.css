@@ -1,0 +1,242 @@
+/* ==========================================================================
+   Графики: линии, столбцы, спарклайны, тултип
+   ========================================================================== */
+
+.ui-chart {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  min-width: 0;
+}
+
+.ui-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.ui-chart__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-secondary);
+}
+
+.ui-chart__swatch {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 4px;
+  border-radius: var(--radius-full);
+}
+
+.ui-chart__swatch.is-dashed {
+  opacity: 0.7;
+}
+
+.ui-chart__canvas {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+.ui-chart__canvas:focus-visible {
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.ui-chart__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ui-chart__grid {
+  stroke: var(--color-chart-grid);
+  stroke-width: 1;
+}
+
+.ui-chart__axis-text {
+  fill: var(--color-ink-muted);
+  font-family: var(--font-family);
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-chart__line {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ui-chart__line.is-dashed {
+  stroke-width: 2;
+  stroke-dasharray: 5 6;
+}
+
+.ui-chart__area {
+  stroke: none;
+}
+
+.ui-chart__guide {
+  stroke: var(--color-scrollbar);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+}
+
+.ui-chart__point {
+  fill: var(--color-surface);
+}
+
+.ui-chart__bar {
+  transition: opacity var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-chart__bar.is-dimmed {
+  opacity: 0.45;
+}
+
+.ui-chart__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--text-sm-lh);
+  text-align: center;
+}
+
+/* Цвета серий — только из токенов */
+.chart-stroke--accent {
+  stroke: var(--color-chart-1);
+}
+.chart-stroke--positive {
+  stroke: var(--color-chart-2);
+}
+.chart-stroke--warning {
+  stroke: var(--color-chart-3);
+}
+.chart-stroke--violet {
+  stroke: var(--color-chart-4);
+}
+.chart-stroke--base {
+  stroke: var(--color-chart-base);
+}
+
+.chart-fill--accent {
+  fill: var(--color-chart-1);
+  background-color: var(--color-chart-1);
+}
+.chart-fill--positive {
+  fill: var(--color-chart-2);
+  background-color: var(--color-chart-2);
+}
+.chart-fill--warning {
+  fill: var(--color-chart-3);
+  background-color: var(--color-chart-3);
+}
+.chart-fill--violet {
+  fill: var(--color-chart-4);
+  background-color: var(--color-chart-4);
+}
+.chart-fill--base {
+  fill: var(--color-chart-base);
+  background-color: var(--color-chart-base);
+}
+
+.chart-fill-surface {
+  fill: var(--color-surface);
+}
+
+.chart-stop--accent {
+  stop-color: var(--color-chart-1);
+}
+.chart-stop--positive {
+  stop-color: var(--color-chart-2);
+}
+.chart-stop--warning {
+  stop-color: var(--color-chart-3);
+}
+.chart-stop--violet {
+  stop-color: var(--color-chart-4);
+}
+.chart-stop--base {
+  stop-color: var(--color-chart-base);
+}
+
+.ui-chart-tooltip {
+  position: absolute;
+  z-index: 2;
+  min-width: 148px;
+  max-width: 232px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  box-shadow: var(--shadow-md);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.ui-chart-tooltip__title {
+  margin-bottom: var(--space-1);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.ui-chart-tooltip__rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ui-chart-tooltip__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  white-space: nowrap;
+}
+
+.ui-chart-tooltip__dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+}
+
+.ui-chart-tooltip__name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--color-ink-secondary);
+}
+
+.ui-chart-tooltip__value {
+  margin-left: auto;
+  padding-left: var(--space-3);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+}
+
+.ui-sparkline {
+  display: block;
+  overflow: visible;
+}

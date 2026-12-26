@@ -1,0 +1,1361 @@
+/* ==========================================================================
+   Элементы управления: кнопки, поля, списки, флажки, переключатели
+   ========================================================================== */
+
+/* ---------- Кнопки ---------- */
+.ui-btn {
+  --btn-h: var(--control-m);
+  --btn-px: var(--space-5);
+  --btn-fs: var(--text-sm);
+  --btn-icon: 18px;
+  --btn-gap: var(--space-2);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--btn-gap);
+  width: fit-content;
+  max-width: 100%;
+  height: var(--btn-h);
+  min-height: var(--btn-h);
+  padding: 0 var(--btn-px);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--btn-fs);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  letter-spacing: normal;
+  white-space: nowrap;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    color var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-instant) var(--ease-out-quint);
+}
+
+.ui-btn--l {
+  --btn-h: var(--control-l);
+  --btn-px: var(--space-6);
+  --btn-fs: var(--text-base);
+  --btn-icon: 20px;
+  --btn-gap: 10px;
+}
+
+.ui-btn--m {
+  --btn-h: var(--control-m);
+  --btn-px: var(--space-5);
+  --btn-fs: var(--text-sm);
+  --btn-icon: 18px;
+  --btn-gap: var(--space-2);
+}
+
+.ui-btn--s {
+  --btn-h: var(--control-s);
+  --btn-px: 14px;
+  --btn-fs: var(--text-sm);
+  --btn-icon: 16px;
+  --btn-gap: 6px;
+}
+
+.ui-btn--xs {
+  --btn-h: var(--control-xs);
+  --btn-px: var(--space-2);
+  --btn-fs: var(--text-xs);
+  --btn-icon: 14px;
+  --btn-gap: var(--space-1);
+  border-radius: var(--radius-sm);
+}
+
+.ui-btn--block {
+  width: 100%;
+}
+
+.ui-btn--icon-only {
+  padding: 0;
+  width: var(--btn-h);
+}
+
+.ui-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--btn-icon);
+  height: var(--btn-icon);
+  font-size: var(--btn-icon);
+  line-height: 0;
+}
+
+.ui-btn__icon svg {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+
+.ui-btn .ui-btn__spinner {
+  font-size: var(--btn-icon);
+}
+
+.ui-btn__label {
+  display: inline-block;
+}
+
+.ui-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+/* Варианты: заливка */
+.ui-btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-ink-inverse);
+}
+
+.ui-btn--secondary {
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+
+.ui-btn--ghost {
+  background-color: transparent;
+  color: var(--color-ink-secondary);
+}
+
+.ui-btn--soft {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+
+.ui-btn--danger {
+  background-color: var(--color-critical);
+  color: var(--color-ink-inverse);
+}
+
+.ui-btn--positive {
+  background-color: var(--color-positive);
+  color: var(--color-ink-inverse);
+}
+
+/* Наведение — только на устройствах с hover */
+@media (hover: hover) {
+  .ui-btn--primary:hover:not(:disabled) {
+    background-color: var(--color-accent-hover);
+  }
+  .ui-btn--secondary:hover:not(:disabled) {
+    background-color: var(--color-surface-soft-hover);
+  }
+  .ui-btn--ghost:hover:not(:disabled) {
+    background-color: var(--color-surface-soft);
+    color: var(--color-ink);
+  }
+  .ui-btn--soft:hover:not(:disabled) {
+    background-color: var(--color-accent-soft-hover);
+  }
+  .ui-btn--danger:hover:not(:disabled) {
+    background-color: var(--color-critical-hover);
+  }
+  .ui-btn--positive:hover:not(:disabled) {
+    background-color: var(--color-positive-hover);
+  }
+}
+
+/* Фокус с клавиатуры повторяет цветовой эффект наведения вне @media (hover) */
+.ui-btn--primary:focus-visible {
+  background-color: var(--color-accent-hover);
+}
+.ui-btn--secondary:focus-visible {
+  background-color: var(--color-surface-soft-hover);
+}
+.ui-btn--ghost:focus-visible {
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+.ui-btn--soft:focus-visible {
+  background-color: var(--color-accent-soft-hover);
+}
+.ui-btn--danger:focus-visible {
+  background-color: var(--color-critical-hover);
+}
+.ui-btn--positive:focus-visible {
+  background-color: var(--color-positive-hover);
+}
+
+/* Нажатие — более тёмная заливка */
+.ui-btn--primary:active:not(:disabled) {
+  background-color: var(--color-accent-pressed);
+}
+.ui-btn--secondary:active:not(:disabled) {
+  background-color: var(--color-surface-soft-pressed);
+}
+.ui-btn--ghost:active:not(:disabled) {
+  background-color: var(--color-surface-soft-pressed);
+  color: var(--color-ink);
+}
+.ui-btn--soft:active:not(:disabled) {
+  background-color: var(--color-accent-soft-hover);
+}
+.ui-btn--danger:active:not(:disabled) {
+  background-color: var(--color-critical-pressed);
+}
+.ui-btn--positive:active:not(:disabled) {
+  background-color: var(--color-positive-pressed);
+}
+
+.ui-btn--loading {
+  cursor: progress;
+}
+
+.ui-btn:disabled:not(.ui-btn--loading) {
+  background-color: var(--color-disabled-fill);
+  color: var(--color-disabled-ink);
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---------- Круглые / квадратные кнопки с иконкой ---------- */
+.ui-icon-btn {
+  --ib-size: var(--control-m);
+  --ib-icon: 20px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--ib-size);
+  height: var(--ib-size);
+  border-radius: var(--radius-full);
+  background-color: transparent;
+  color: var(--color-ink-secondary);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    color var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-instant) var(--ease-out-quint);
+}
+
+.ui-icon-btn--l {
+  --ib-size: var(--control-l);
+  --ib-icon: 22px;
+}
+.ui-icon-btn--m {
+  --ib-size: var(--control-m);
+  --ib-icon: 20px;
+}
+.ui-icon-btn--s {
+  --ib-size: var(--control-s);
+  --ib-icon: 18px;
+}
+.ui-icon-btn--xs {
+  --ib-size: var(--control-xs);
+  --ib-icon: 14px;
+}
+
+.ui-icon-btn--square {
+  border-radius: var(--radius-md);
+}
+.ui-icon-btn--xs.ui-icon-btn--square {
+  border-radius: var(--radius-sm);
+}
+
+.ui-icon-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--ib-icon);
+  height: var(--ib-icon);
+  font-size: var(--ib-icon);
+  line-height: 0;
+}
+.ui-icon-btn__icon svg {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+.ui-icon-btn__spinner {
+  font-size: var(--ib-icon);
+}
+
+.ui-icon-btn--ghost {
+  background-color: transparent;
+  color: var(--color-ink-secondary);
+}
+.ui-icon-btn--secondary {
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+.ui-icon-btn--primary {
+  background-color: var(--color-accent);
+  color: var(--color-ink-inverse);
+}
+.ui-icon-btn--soft {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+.ui-icon-btn--danger {
+  background-color: var(--color-critical);
+  color: var(--color-ink-inverse);
+}
+.ui-icon-btn--positive {
+  background-color: var(--color-positive);
+  color: var(--color-ink-inverse);
+}
+
+@media (hover: hover) {
+  .ui-icon-btn--ghost:hover:not(:disabled) {
+    background-color: var(--color-surface-soft);
+    color: var(--color-ink);
+  }
+  .ui-icon-btn--secondary:hover:not(:disabled) {
+    background-color: var(--color-surface-soft-hover);
+  }
+  .ui-icon-btn--primary:hover:not(:disabled) {
+    background-color: var(--color-accent-hover);
+  }
+  .ui-icon-btn--soft:hover:not(:disabled) {
+    background-color: var(--color-accent-soft-hover);
+  }
+  .ui-icon-btn--danger:hover:not(:disabled) {
+    background-color: var(--color-critical-hover);
+  }
+  .ui-icon-btn--positive:hover:not(:disabled) {
+    background-color: var(--color-positive-hover);
+  }
+}
+
+.ui-icon-btn--ghost:focus-visible {
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+.ui-icon-btn--secondary:focus-visible {
+  background-color: var(--color-surface-soft-hover);
+}
+.ui-icon-btn--primary:focus-visible {
+  background-color: var(--color-accent-hover);
+}
+.ui-icon-btn--soft:focus-visible {
+  background-color: var(--color-accent-soft-hover);
+}
+.ui-icon-btn--danger:focus-visible {
+  background-color: var(--color-critical-hover);
+}
+.ui-icon-btn--positive:focus-visible {
+  background-color: var(--color-positive-hover);
+}
+
+.ui-icon-btn--ghost:active:not(:disabled) {
+  background-color: var(--color-surface-soft-pressed);
+  color: var(--color-ink);
+}
+.ui-icon-btn--secondary:active:not(:disabled) {
+  background-color: var(--color-surface-soft-pressed);
+}
+.ui-icon-btn--primary:active:not(:disabled) {
+  background-color: var(--color-accent-pressed);
+}
+.ui-icon-btn--soft:active:not(:disabled) {
+  background-color: var(--color-accent-soft-hover);
+}
+.ui-icon-btn--danger:active:not(:disabled) {
+  background-color: var(--color-critical-pressed);
+}
+.ui-icon-btn--positive:active:not(:disabled) {
+  background-color: var(--color-positive-pressed);
+}
+
+.ui-icon-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.ui-icon-btn:disabled:not(.ui-icon-btn--loading) {
+  background-color: var(--color-disabled-fill);
+  color: var(--color-disabled-ink);
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ---------- Общая обёртка поля ---------- */
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: 360px;
+  min-width: 0;
+}
+
+.ui-field--fluid {
+  max-width: none;
+}
+
+.ui-field__label {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  width: fit-content;
+  font-size: var(--text-sm);
+  line-height: var(--text-sm-lh);
+  font-weight: var(--weight-medium);
+  color: var(--color-ink);
+}
+
+.ui-field--s .ui-field__label {
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+}
+
+.ui-field__optional {
+  color: var(--color-ink-muted);
+  font-weight: var(--weight-regular);
+}
+
+.ui-field__hint {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+.ui-field__error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  font-weight: var(--weight-medium);
+  color: var(--color-critical-ink);
+  text-wrap: pretty;
+}
+
+.ui-field__error svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  margin-top: 1.5px;
+  color: var(--color-critical);
+}
+
+.ui-field__meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.ui-field__meta .ui-field__error,
+.ui-field__meta .ui-field__hint {
+  flex: 1 1 auto;
+}
+
+/* ---------- Поля ввода ---------- */
+.ui-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  height: var(--control-m);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--color-field);
+  color: var(--color-ink);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    outline-color var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-field--l .ui-input {
+  height: var(--control-l);
+  padding-inline: var(--space-4);
+}
+
+.ui-field--s .ui-input {
+  height: var(--control-s);
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-sm);
+  gap: var(--space-2);
+}
+
+.ui-input__control {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: var(--text-base);
+  line-height: var(--text-base-lh);
+  letter-spacing: normal;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.ui-field--s .ui-input__control {
+  font-size: var(--text-sm);
+}
+
+.ui-input__control::placeholder {
+  color: var(--color-ink-placeholder);
+  opacity: 1;
+}
+
+.ui-input__control:-webkit-autofill,
+.ui-input__control:-webkit-autofill:hover,
+.ui-input__control:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-ink);
+  -webkit-box-shadow: 0 0 0 1000px var(--color-surface) inset;
+  caret-color: var(--color-ink);
+  transition: background-color 9999s ease-out 0s;
+}
+
+.ui-input__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  font-size: 18px;
+  line-height: 0;
+  color: var(--color-ink-muted);
+}
+
+.ui-field--s .ui-input__icon {
+  font-size: 16px;
+}
+
+.ui-input__icon svg {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+
+.ui-input__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  margin-right: calc(-1 * var(--space-2));
+  border-radius: var(--radius-full);
+  color: var(--color-ink-muted);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    color var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-instant) var(--ease-out-quint);
+}
+
+.ui-field--s .ui-input__toggle {
+  width: 28px;
+  height: 28px;
+  margin-right: calc(-1 * var(--space-2));
+}
+
+.ui-input__toggle svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+@media (hover: hover) {
+  .ui-field:hover .ui-input:not(.ui-input--disabled):not(.is-open) {
+    background-color: var(--color-field-hover);
+  }
+  .ui-input__toggle:hover:not(:disabled) {
+    background-color: var(--color-surface-soft);
+    color: var(--color-ink);
+  }
+}
+
+.ui-input__toggle:focus-visible {
+  background-color: var(--color-surface-soft);
+  color: var(--color-ink);
+}
+
+.ui-input__toggle:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.ui-input:focus-within {
+  background-color: var(--color-surface);
+  outline-color: var(--color-focus);
+}
+
+.ui-input--error {
+  background-color: var(--color-critical-soft);
+}
+
+@media (hover: hover) {
+  .ui-field:hover .ui-input--error:not(.ui-input--disabled):not(.is-open) {
+    background-color: var(--color-critical-soft-hover);
+  }
+}
+
+.ui-input--error:focus-within,
+.ui-input--error:focus-visible,
+.ui-input--error.is-open {
+  background-color: var(--color-critical-soft);
+  outline-color: var(--color-critical);
+}
+
+.ui-input--disabled {
+  background-color: var(--color-surface-soft);
+  color: var(--color-disabled-ink);
+  cursor: not-allowed;
+}
+
+.ui-input--disabled .ui-input__control {
+  color: var(--color-disabled-ink);
+  -webkit-text-fill-color: var(--color-disabled-ink);
+  cursor: not-allowed;
+}
+
+.ui-input--disabled .ui-input__control::placeholder {
+  color: var(--color-disabled-ink);
+}
+
+.ui-input--disabled .ui-input__icon,
+.ui-input--disabled .ui-input__toggle {
+  color: var(--color-disabled-ink);
+  pointer-events: none;
+}
+
+/* ---------- Многострочное поле ---------- */
+.ui-textarea {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-md);
+  background-color: var(--color-field);
+  outline: 2px solid transparent;
+  outline-offset: -2px;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    outline-color var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-textarea__control {
+  display: block;
+  width: 100%;
+  min-height: 112px;
+  margin: 0;
+  padding: var(--space-3);
+  border: 0;
+  outline: none;
+  border-radius: inherit;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: var(--text-base);
+  line-height: var(--text-base-lh);
+  letter-spacing: normal;
+  resize: vertical;
+}
+
+.ui-textarea__control::placeholder {
+  color: var(--color-ink-placeholder);
+  opacity: 1;
+}
+
+.ui-field--s .ui-textarea {
+  border-radius: var(--radius-sm);
+}
+.ui-field--s .ui-textarea__control {
+  min-height: 96px;
+  padding: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+@media (hover: hover) {
+  .ui-field--textarea:hover .ui-textarea:not(.ui-input--disabled) {
+    background-color: var(--color-field-hover);
+  }
+  .ui-field--textarea:hover .ui-textarea.ui-input--error:not(.ui-input--disabled) {
+    background-color: var(--color-critical-soft-hover);
+  }
+}
+
+.ui-textarea:focus-within {
+  background-color: var(--color-surface);
+  outline-color: var(--color-focus);
+}
+
+.ui-textarea.ui-input--error {
+  background-color: var(--color-critical-soft);
+}
+
+.ui-textarea.ui-input--error:focus-within {
+  background-color: var(--color-critical-soft);
+  outline-color: var(--color-critical);
+}
+
+.ui-textarea.ui-input--disabled {
+  background-color: var(--color-surface-soft);
+}
+
+.ui-textarea.ui-input--disabled .ui-textarea__control {
+  color: var(--color-disabled-ink);
+  -webkit-text-fill-color: var(--color-disabled-ink);
+  resize: none;
+  cursor: not-allowed;
+}
+
+.ui-textarea__count {
+  flex: none;
+  padding-top: 1px;
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-muted);
+  white-space: nowrap;
+}
+
+.ui-textarea__count.is-limit {
+  color: var(--color-critical-ink);
+  font-weight: var(--weight-medium);
+}
+
+/* ---------- Select / MultiSelect (триггеры) ---------- */
+.ui-select__trigger,
+.ui-multiselect__trigger {
+  justify-content: space-between;
+  gap: var(--space-2);
+  text-align: left;
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  cursor: pointer;
+}
+
+.ui-field--s .ui-select__trigger,
+.ui-field--s .ui-multiselect__trigger {
+  font-size: var(--text-sm);
+}
+
+.ui-select__trigger:focus-visible,
+.ui-multiselect__trigger:focus-visible {
+  background-color: var(--color-surface);
+  outline-color: var(--color-focus);
+}
+
+.ui-input--error.ui-select__trigger:focus-visible,
+.ui-input--error.ui-multiselect__trigger:focus-visible,
+.ui-input--error.ui-select__trigger.is-open,
+.ui-input--error.ui-multiselect__trigger.is-open {
+  background-color: var(--color-critical-soft);
+  outline-color: var(--color-critical);
+}
+
+.ui-select__trigger:disabled,
+.ui-multiselect__trigger:disabled {
+  cursor: not-allowed;
+}
+
+.ui-select__value {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-ink);
+}
+
+.ui-select__value.is-placeholder {
+  color: var(--color-ink-placeholder);
+}
+
+.ui-input--disabled .ui-select__value {
+  color: var(--color-disabled-ink);
+}
+
+.ui-select__caret {
+  flex: none;
+  color: var(--color-ink-muted);
+  transition: transform var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-input--disabled .ui-select__caret {
+  color: var(--color-disabled-ink);
+}
+
+.ui-select__trigger.is-open .ui-select__caret,
+.ui-multiselect__trigger.is-open .ui-select__caret {
+  transform: rotate(180deg);
+}
+
+.ui-multiselect__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: none;
+}
+
+.ui-multiselect__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+  font-size: var(--text-xs);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+}
+
+/* ---------- Чипы выбранных значений ---------- */
+.ui-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ui-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  max-width: 100%;
+  height: 28px;
+  padding: 0 var(--space-1) 0 var(--space-3);
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+  font-size: var(--text-xs);
+  line-height: 1;
+  font-weight: var(--weight-medium);
+}
+
+.ui-chip__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ui-chip__remove {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  color: var(--color-accent-ink);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-instant) var(--ease-out-quint);
+}
+
+@media (hover: hover) {
+  .ui-chip__remove:hover {
+    background-color: var(--color-accent-soft-hover);
+  }
+}
+
+.ui-chip__remove:focus-visible {
+  background-color: var(--color-accent-soft-hover);
+}
+
+.ui-chip__remove:active {
+  transform: scale(0.96);
+}
+
+/* ---------- Флажок ---------- */
+.ui-checkbox-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.ui-checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  width: fit-content;
+  max-width: 100%;
+  min-height: 24px;
+  padding: var(--space-1) 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ui-checkbox__input {
+  position: absolute;
+  top: 0;
+  left: -2px;
+  z-index: 1;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.ui-checkbox__box {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-top: var(--space-1);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-switch-off);
+  color: var(--color-ink-inverse);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    box-shadow var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-checkbox__mark {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-checkbox__mark svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+.ui-checkbox__input:checked + .ui-checkbox__box,
+.ui-checkbox__input:indeterminate + .ui-checkbox__box {
+  background-color: var(--color-accent);
+}
+
+.ui-checkbox__input:checked + .ui-checkbox__box .ui-checkbox__mark--check,
+.ui-checkbox__input:indeterminate + .ui-checkbox__box .ui-checkbox__mark--minus {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media (hover: hover) {
+  .ui-checkbox:hover .ui-checkbox__input:not(:disabled):not(:checked):not(:indeterminate) + .ui-checkbox__box {
+    background-color: var(--color-switch-off-hover);
+  }
+  .ui-checkbox:hover .ui-checkbox__input:checked:not(:disabled) + .ui-checkbox__box,
+  .ui-checkbox:hover .ui-checkbox__input:indeterminate:not(:disabled) + .ui-checkbox__box {
+    background-color: var(--color-accent-hover);
+  }
+}
+
+.ui-checkbox__input:focus-visible + .ui-checkbox__box {
+  background-color: var(--color-accent-soft);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.ui-checkbox__input:not(:checked):focus-visible + .ui-checkbox__box {
+  background-color: var(--color-switch-off-hover);
+}
+
+.ui-checkbox__input:checked:focus-visible + .ui-checkbox__box,
+.ui-checkbox__input:indeterminate:focus-visible + .ui-checkbox__box {
+  background-color: var(--color-accent-hover);
+}
+
+.ui-checkbox__input:active:not(:disabled) + .ui-checkbox__box {
+  transform: scale(0.94);
+}
+
+.ui-checkbox__input:disabled {
+  cursor: not-allowed;
+}
+
+.ui-checkbox__input:disabled + .ui-checkbox__box {
+  background-color: var(--color-disabled-fill);
+  color: var(--color-disabled-ink);
+  box-shadow: none;
+}
+
+.ui-checkbox.is-disabled {
+  cursor: not-allowed;
+}
+
+.ui-checkbox.is-disabled .ui-checkbox__label,
+.ui-checkbox.is-disabled .ui-checkbox__desc {
+  color: var(--color-disabled-ink);
+}
+
+.ui-checkbox.is-error .ui-checkbox__input:not(:checked):not(:indeterminate) + .ui-checkbox__box {
+  background-color: var(--color-critical-soft);
+}
+
+.ui-checkbox__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ui-checkbox__label {
+  font-size: var(--text-sm);
+  line-height: var(--text-base-lh);
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+
+.ui-checkbox__desc {
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-muted);
+  text-wrap: pretty;
+}
+
+/* ---------- Переключатель ---------- */
+.ui-switch-field {
+  display: inline-flex;
+}
+
+.ui-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: fit-content;
+  max-width: 100%;
+  min-height: 24px;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ui-switch__track {
+  position: relative;
+  flex: none;
+  width: 40px;
+  height: 24px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-switch-off);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    box-shadow var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-switch__thumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface);
+  transition: transform var(--duration-fast) var(--ease-out-quint);
+}
+
+.ui-switch.is-checked .ui-switch__track {
+  background-color: var(--color-accent);
+}
+
+.ui-switch.is-checked .ui-switch__thumb {
+  transform: translateX(16px);
+}
+
+@media (hover: hover) {
+  .ui-switch:hover:not(:disabled) .ui-switch__track {
+    background-color: var(--color-switch-off-hover);
+  }
+  .ui-switch.is-checked:hover:not(:disabled) .ui-switch__track {
+    background-color: var(--color-accent-hover);
+  }
+}
+
+.ui-switch:focus-visible .ui-switch__track {
+  background-color: var(--color-switch-off-hover);
+  box-shadow: 0 0 0 3px var(--color-accent-soft);
+}
+
+.ui-switch.is-checked:focus-visible .ui-switch__track {
+  background-color: var(--color-accent-hover);
+}
+
+.ui-switch:active:not(:disabled) .ui-switch__thumb {
+  transform: scale(0.92);
+}
+
+.ui-switch.is-checked:active:not(:disabled) .ui-switch__thumb {
+  transform: translateX(16px) scale(0.92);
+}
+
+.ui-switch.is-disabled {
+  cursor: not-allowed;
+}
+
+.ui-switch.is-disabled .ui-switch__track {
+  background-color: var(--color-disabled-fill);
+}
+
+.ui-switch.is-disabled .ui-switch__label,
+.ui-switch.is-disabled .ui-switch__desc {
+  color: var(--color-disabled-ink);
+}
+
+.ui-switch__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ui-switch__label {
+  font-size: var(--text-sm);
+  line-height: var(--text-base-lh);
+  color: var(--color-ink);
+}
+
+.ui-switch__desc {
+  font-size: var(--text-xs);
+  line-height: var(--text-xs-lh);
+  color: var(--color-ink-muted);
+}
+
+/* ---------- Сегментированный переключатель и вкладки ---------- */
+.ui-segmented,
+.ui-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: fit-content;
+  max-width: 100%;
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-soft);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ui-segmented::-webkit-scrollbar,
+.ui-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.ui-segmented__item,
+.ui-tabs__tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  flex: none;
+  height: 36px;
+  padding: 0 var(--space-3);
+  border-radius: max(var(--radius-none), calc(var(--radius-md) - var(--space-1)));
+  background-color: transparent;
+  color: var(--color-ink-secondary);
+  font-size: var(--text-sm);
+  line-height: 1;
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-quint),
+    color var(--duration-fast) var(--ease-out-quint),
+    transform var(--duration-instant) var(--ease-out-quint);
+}
+
+.ui-segmented--s .ui-segmented__item,
+.ui-tabs--s .ui-tabs__tab {
+  height: 28px;
+  padding: 0 var(--space-3);
+  font-size: var(--text-xs);
+}
+
+.ui-segmented__item.is-active,
+.ui-tabs__tab.is-active {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-weight: var(--weight-semibold);
+}
+
+@media (hover: hover) {
+  .ui-segmented__item:hover:not(:disabled):not(.is-active),
+  .ui-tabs__tab:hover:not(:disabled):not(.is-active) {
+    background-color: var(--color-surface-soft-hover);
+    color: var(--color-ink);
+  }
+}
+
+.ui-segmented__item:focus-visible:not(.is-active),
+.ui-tabs__tab:focus-visible:not(.is-active) {
+  background-color: var(--color-surface-soft-hover);
+  color: var(--color-ink);
+}
+
+.ui-segmented__item.is-active:focus-visible,
+.ui-tabs__tab.is-active:focus-visible {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+
+.ui-segmented__item:active:not(:disabled),
+.ui-tabs__tab:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.ui-segmented__item:disabled,
+.ui-tabs__tab:disabled {
+  color: var(--color-disabled-ink);
+  cursor: not-allowed;
+}
+
+.ui-segmented__icon,
+.ui-tabs__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 0;
+}
+
+.ui-segmented--s .ui-segmented__icon,
+.ui-tabs--s .ui-tabs__icon {
+  font-size: 16px;
+}
+
+.ui-segmented__icon svg,
+.ui-tabs__icon svg {
+  width: 1em;
+  height: 1em;
+  display: block;
+}
+
+.ui-tabs__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-soft-hover);
+  color: var(--color-ink-secondary);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+}
+
+.ui-tabs__tab.is-active .ui-tabs__badge {
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+}
+
+.ui-tabs-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.ui-tabs__panel {
+  width: 100%;
+  outline: none;
+}
+
+/* ---------- Диапазон дат ---------- */
+.ui-daterange__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.ui-daterange__field {
+  position: relative;
+  flex: 1 1 140px;
+  width: auto;
+  min-width: 140px;
+  max-width: 190px;
+}
+
+.ui-daterange__input {
+  width: 100%;
+  min-width: 0;
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.ui-daterange__field:focus-within .ui-daterange__input {
+  color: var(--color-ink);
+  -webkit-text-fill-color: var(--color-ink);
+}
+
+.ui-daterange__display {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  right: 32px;
+  overflow: hidden;
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.ui-daterange__display.is-placeholder {
+  color: var(--color-ink-placeholder);
+}
+
+.ui-field--s .ui-daterange__display {
+  left: 10px;
+}
+
+.ui-field--l .ui-daterange__display {
+  left: 16px;
+  font-size: var(--text-base);
+}
+
+.ui-daterange__field:focus-within .ui-daterange__display,
+.ui-daterange__field .ui-daterange__input:disabled ~ .ui-daterange__display {
+  opacity: 0;
+}
+
+.ui-field--disabled .ui-daterange__display {
+  color: var(--color-disabled-ink);
+}
+
+.ui-field--l .ui-daterange__input {
+  font-size: var(--text-base);
+}
+
+.ui-daterange__input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.65;
+  transition: opacity var(--duration-fast) var(--ease-out-quint);
+}
+
+@media (hover: hover) {
+  .ui-daterange__input:hover::-webkit-calendar-picker-indicator {
+    opacity: 1;
+  }
+}
+
+.ui-daterange__sep {
+  color: var(--color-ink-muted);
+  font-size: var(--text-sm);
+  line-height: 1;
+  user-select: none;
+}

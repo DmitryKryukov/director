@@ -1,0 +1,4 @@
+ym:s:dateTime	ym:s:visitID	ym:s:clientID	ym:s:lastTrafficSource	ym:s:lastAdvEngine	ym:s:UTMSource	ym:s:UTMCampaign	ym:s:goalsID
+2026-01-10 10:00:00	1001	visitor-1	ad	Yandex Direct	yandex	111_весенняя	111,222
+2026-01-10 10:05:00	1002	visitor-1	organic	Google	google		--
+2026-01-10T22:30:00Z	1003	visitor-2	ad	Yandex Direct	yandex	111_весенняя	["111"]

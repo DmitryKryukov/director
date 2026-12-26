@@ -1,0 +1,2619 @@
+{
+  "attention": [
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "199",
+      "base_value": 199.07,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_pct": -23.735369,
+      "current_value": 151.82,
+      "direction": "down",
+      "entity": "Аккаунт",
+      "id": "account:account:goal_visits",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "account",
+      "severity": "critical",
+      "summary": "Достижения целей: 152 (−24% к прошлой неделе, было 199)",
+      "value_text": "152"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "156",
+      "base_value": 155.52,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_pct": -23.707562,
+      "current_value": 118.65,
+      "direction": "down",
+      "entity": "Аккаунт",
+      "id": "account:account:goal_visitors",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "account",
+      "severity": "critical",
+      "summary": "Целевые посетители: 119 (−24% к прошлой неделе, было 156)",
+      "value_text": "119"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "198 595 ₽",
+      "base_value": 198594.74,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_pct": -23.344133,
+      "current_value": 152234.52,
+      "direction": "down",
+      "entity": "Аккаунт",
+      "id": "account:account:revenue",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "account",
+      "severity": "critical",
+      "summary": "Выручка: 152 235 ₽ (−23% к прошлой неделе, было 198 595 ₽)",
+      "value_text": "152 235 ₽"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "5 114",
+      "base_value": 5114.0,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_pct": -21.216269,
+      "current_value": 4029.0,
+      "direction": "down",
+      "entity": "Аккаунт",
+      "id": "account:account:visits",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "account",
+      "severity": "critical",
+      "summary": "Визиты: 4 029 (−21% к прошлой неделе, было 5 114)",
+      "value_text": "4 029"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "6 553",
+      "base_value": 6553.0,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_pct": -21.120098,
+      "current_value": 5169.0,
+      "direction": "down",
+      "entity": "Аккаунт",
+      "id": "account:account:clicks",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "account",
+      "severity": "critical",
+      "summary": "Клики: 5 169 (−21% к прошлой неделе, было 6 553)",
+      "value_text": "5 169"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "865",
+      "base_value": 865.0,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_pct": -38.612717,
+      "current_value": 531.0,
+      "direction": "down",
+      "entity": "Кампания «РСЯ — ретаргетинг»",
+      "id": "campaign:103:clicks",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "summary": "Клики: 531 (−39% к прошлой неделе, было 865)",
+      "value_text": "531"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "10",
+      "base_value": 10.49,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_pct": -38.226883,
+      "current_value": 6.48,
+      "direction": "down",
+      "entity": "Кампания «РСЯ — ретаргетинг»",
+      "id": "campaign:103:goal_visits",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "summary": "Достижения целей: 6 (−38% к прошлой неделе, было 10)",
+      "value_text": "6"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "8",
+      "base_value": 8.2,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_pct": -38.04878,
+      "current_value": 5.08,
+      "direction": "down",
+      "entity": "Кампания «РСЯ — ретаргетинг»",
+      "id": "campaign:103:goal_visitors",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "summary": "Целевые посетители: 5 (−38% к прошлой неделе, было 8)",
+      "value_text": "5"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "656",
+      "base_value": 656.0,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_pct": -37.957317,
+      "current_value": 407.0,
+      "direction": "down",
+      "entity": "Кампания «РСЯ — ретаргетинг»",
+      "id": "campaign:103:visits",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "summary": "Визиты: 407 (−38% к прошлой неделе, было 656)",
+      "value_text": "407"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_text": "8 289 ₽",
+      "base_value": 8288.57,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_pct": -36.625015,
+      "current_value": 5252.88,
+      "direction": "down",
+      "entity": "Кампания «РСЯ — ретаргетинг»",
+      "id": "campaign:103:revenue",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "summary": "Выручка: 5 253 ₽ (−37% к прошлой неделе, было 8 289 ₽)",
+      "value_text": "5 253 ₽"
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "significant_metrics": [
+        "clicks",
+        "ctr",
+        "cpc",
+        "visits",
+        "goal_visitors",
+        "goal_visits",
+        "cpa",
+        "revenue",
+        "roas"
+      ]
+    },
+    {
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "significant_metrics": [
+        "cost",
+        "clicks",
+        "ctr",
+        "visits",
+        "bounce_rate",
+        "goal_visitors",
+        "goal_visits",
+        "revenue"
+      ]
+    },
+    {
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "significant_metrics": [
+        "cost",
+        "clicks",
+        "ctr",
+        "cpc",
+        "visits",
+        "goal_visitors",
+        "goal_visits",
+        "cpa",
+        "revenue",
+        "roas"
+      ]
+    },
+    {
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "significant_metrics": [
+        "cost",
+        "clicks",
+        "ctr",
+        "visits",
+        "goal_visitors",
+        "goal_visits",
+        "revenue"
+      ]
+    }
+  ],
+  "deviations": [
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 6553.0,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -1384.0,
+      "change_pct": -21.120098,
+      "current_value": 5169.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 5.615397,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -1.163316,
+      "change_pct": -20.716536,
+      "current_value": 4.452081,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "account",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 5.56468,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -1.112599,
+      "change_pct": -19.993936,
+      "current_value": 4.452081,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "account",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 5114.0,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -1085.0,
+      "change_pct": -21.216269,
+      "current_value": 4029.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 155.52,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -36.87,
+      "change_pct": -23.707562,
+      "current_value": 118.65,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 149.21,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -30.56,
+      "change_pct": -20.481201,
+      "current_value": 118.65,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 199.07,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -47.25,
+      "change_pct": -23.735369,
+      "current_value": 151.82,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 190.995,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -39.175,
+      "change_pct": -20.511008,
+      "current_value": 151.82,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 198594.74,
+      "campaign_ext": "",
+      "campaign_name": "Демо-аккаунт для недельной сводки",
+      "change_abs": -46360.22,
+      "change_pct": -23.344133,
+      "current_value": 152234.52,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "account",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 2704.0,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -692.0,
+      "change_pct": -25.591716,
+      "current_value": 2012.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 2537.928571,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -525.928571,
+      "change_pct": -20.722749,
+      "current_value": 2012.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 12.001243,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -3.086359,
+      "change_pct": -25.716999,
+      "current_value": 8.914883,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 12.001527,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -3.086644,
+      "change_pct": -25.718761,
+      "current_value": 8.914883,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 27.918913,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": 8.472603,
+      "change_pct": 30.347182,
+      "current_value": 36.391516,
+      "direction": "up",
+      "label": "CPC",
+      "metric": "cpc",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 28.138357,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": 8.253159,
+      "change_pct": 29.330635,
+      "current_value": 36.391516,
+      "direction": "up",
+      "label": "CPC",
+      "metric": "cpc",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 2177.0,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -582.0,
+      "change_pct": -26.734038,
+      "current_value": 1595.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 2076.285714,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -481.285714,
+      "change_pct": -23.180129,
+      "current_value": 1595.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 97.09,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -27.4,
+      "change_pct": -28.221238,
+      "current_value": 69.69,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 92.829286,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -23.139286,
+      "change_pct": -24.926709,
+      "current_value": 69.69,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 124.31,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -35.15,
+      "change_pct": -28.276084,
+      "current_value": 89.16,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 118.825714,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -29.665714,
+      "change_pct": -24.965736,
+      "current_value": 89.16,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 607.294184,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": 213.923066,
+      "change_pct": 35.225608,
+      "current_value": 821.21725,
+      "direction": "up",
+      "label": "CPA",
+      "metric": "cpa",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 601.372584,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": 219.844666,
+      "change_pct": 36.557148,
+      "current_value": 821.21725,
+      "direction": "up",
+      "label": "CPA",
+      "metric": "cpa",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 130219.97,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -36680.13,
+      "change_pct": -28.167822,
+      "current_value": 93539.84,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 119416.701429,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -25876.861429,
+      "change_pct": -21.669382,
+      "current_value": 93539.84,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 172.493368,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -44.741135,
+      "change_pct": -25.937887,
+      "current_value": 127.752233,
+      "direction": "down",
+      "label": "ROAS",
+      "metric": "roas",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 167.474814,
+      "campaign_ext": "101",
+      "campaign_name": "Поиск — брендовые запросы",
+      "change_abs": -39.722581,
+      "change_pct": -23.71854,
+      "current_value": 127.752233,
+      "direction": "down",
+      "label": "ROAS",
+      "metric": "roas",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 98586.08,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -24857.94,
+      "change_pct": -25.214452,
+      "current_value": 73728.14,
+      "direction": "down",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 96568.831429,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -22840.691429,
+      "change_pct": -23.65224,
+      "current_value": 73728.14,
+      "direction": "down",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 2371.0,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -523.0,
+      "change_pct": -22.058203,
+      "current_value": 1848.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 6.999469,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -1.540089,
+      "change_pct": -22.002942,
+      "current_value": 5.45938,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 7.000408,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -1.541029,
+      "change_pct": -22.013411,
+      "current_value": 5.45938,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 1786.0,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -397.0,
+      "change_pct": -22.228443,
+      "current_value": 1389.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 1779.785714,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -390.785714,
+      "change_pct": -21.956897,
+      "current_value": 1389.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 32.596048,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": 8.199604,
+      "change_pct": 25.15521,
+      "current_value": 40.795653,
+      "direction": "up",
+      "label": "Отказы",
+      "metric": "bounce_rate",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 32.251523,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": 8.544129,
+      "change_pct": 26.492173,
+      "current_value": 40.795653,
+      "direction": "up",
+      "label": "Отказы",
+      "metric": "bounce_rate",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 39.79,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -9.29,
+      "change_pct": -23.347575,
+      "current_value": 30.5,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 38.692143,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -8.192143,
+      "change_pct": -21.172626,
+      "current_value": 30.5,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 50.93,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -11.88,
+      "change_pct": -23.326134,
+      "current_value": 39.05,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 49.538571,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -10.488571,
+      "change_pct": -21.172535,
+      "current_value": 39.05,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 44126.67,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -10066.41,
+      "change_pct": -22.81253,
+      "current_value": 34060.26,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 43451.572857,
+      "campaign_ext": "102",
+      "campaign_name": "Поиск — общие запросы",
+      "change_abs": -9391.312857,
+      "change_pct": -21.613286,
+      "current_value": 34060.26,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 16263.37,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -9103.2,
+      "change_pct": -55.973639,
+      "current_value": 7160.17,
+      "direction": "down",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 16065.144286,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -8904.974286,
+      "change_pct": -55.430403,
+      "current_value": 7160.17,
+      "direction": "down",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 865.0,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -334.0,
+      "change_pct": -38.612717,
+      "current_value": 531.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 843.071429,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -312.071429,
+      "change_pct": -37.016013,
+      "current_value": 531.0,
+      "direction": "down",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 1.800283,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -0.683869,
+      "change_pct": -37.986751,
+      "current_value": 1.116414,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 1.799995,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -0.683581,
+      "change_pct": -37.976836,
+      "current_value": 1.116414,
+      "direction": "down",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 18.801584,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -5.317271,
+      "change_pct": -28.280975,
+      "current_value": 13.484313,
+      "direction": "down",
+      "label": "CPC",
+      "metric": "cpc",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 19.046818,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -5.562506,
+      "change_pct": -29.204383,
+      "current_value": 13.484313,
+      "direction": "down",
+      "label": "CPC",
+      "metric": "cpc",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 656.0,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -249.0,
+      "change_pct": -37.957317,
+      "current_value": 407.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 627.928571,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -220.928571,
+      "change_pct": -35.183711,
+      "current_value": 407.0,
+      "direction": "down",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 8.2,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -3.12,
+      "change_pct": -38.04878,
+      "current_value": 5.08,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 7.782857,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -2.702857,
+      "change_pct": -34.728341,
+      "current_value": 5.08,
+      "direction": "down",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 10.49,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -4.01,
+      "change_pct": -38.226883,
+      "current_value": 6.48,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 9.96,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -3.48,
+      "change_pct": -34.939759,
+      "current_value": 6.48,
+      "direction": "down",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 1550.368923,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -445.404417,
+      "change_pct": -28.728931,
+      "current_value": 1104.964506,
+      "direction": "down",
+      "label": "CPA",
+      "metric": "cpa",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 1612.857032,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -507.892526,
+      "change_pct": -31.490238,
+      "current_value": 1104.964506,
+      "direction": "down",
+      "label": "CPA",
+      "metric": "cpa",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 8288.57,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -3035.69,
+      "change_pct": -36.625015,
+      "current_value": 5252.88,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 7792.378571,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": -2539.498571,
+      "change_pct": -32.589517,
+      "current_value": 5252.88,
+      "direction": "down",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "critical",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 50.964652,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": 22.397851,
+      "change_pct": 43.947816,
+      "current_value": 73.362504,
+      "direction": "up",
+      "label": "ROAS",
+      "metric": "roas",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 48.611287,
+      "campaign_ext": "103",
+      "campaign_name": "РСЯ — ретаргетинг",
+      "change_abs": 24.751217,
+      "change_pct": 50.916604,
+      "current_value": 73.362504,
+      "direction": "up",
+      "label": "ROAS",
+      "metric": "roas",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 20887.15,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 8905.82,
+      "change_pct": 42.637794,
+      "current_value": 29792.97,
+      "direction": "up",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 19687.197857,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 10105.772143,
+      "change_pct": 51.331694,
+      "current_value": 29792.97,
+      "direction": "up",
+      "label": "Расход",
+      "metric": "cost",
+      "scope": "campaign",
+      "severity": "warning",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 613.0,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 165.0,
+      "change_pct": 26.916803,
+      "current_value": 778.0,
+      "direction": "up",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 583.0,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 195.0,
+      "change_pct": 33.447684,
+      "current_value": 778.0,
+      "direction": "up",
+      "label": "Клики",
+      "metric": "clicks",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 5.006534,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 1.412079,
+      "change_pct": 28.204713,
+      "current_value": 6.418612,
+      "direction": "up",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 5.000072,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 1.41854,
+      "change_pct": 28.370398,
+      "current_value": 6.418612,
+      "direction": "up",
+      "label": "CTR",
+      "metric": "ctr",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "percent"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 495.0,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 143.0,
+      "change_pct": 28.888889,
+      "current_value": 638.0,
+      "direction": "up",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 465.928571,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 172.071429,
+      "change_pct": 36.93086,
+      "current_value": 638.0,
+      "direction": "up",
+      "label": "Визиты",
+      "metric": "visits",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 10.44,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 2.94,
+      "change_pct": 28.16092,
+      "current_value": 13.38,
+      "direction": "up",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 9.905714,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 3.474286,
+      "change_pct": 35.073551,
+      "current_value": 13.38,
+      "direction": "up",
+      "label": "Целевые посетители",
+      "metric": "goal_visitors",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 13.34,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 3.79,
+      "change_pct": 28.410795,
+      "current_value": 17.13,
+      "direction": "up",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 12.670714,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 4.459286,
+      "change_pct": 35.193641,
+      "current_value": 17.13,
+      "direction": "up",
+      "label": "Достижения целей",
+      "metric": "goal_visits",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "count"
+    },
+    {
+      "base_key": "previous_week",
+      "base_label": "Предыдущая неделя (2–3 марта 2026)",
+      "base_value": 15959.53,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 3422.01,
+      "change_pct": 21.441797,
+      "current_value": 19381.54,
+      "direction": "up",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    },
+    {
+      "base_key": "previous_month_avg",
+      "base_label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+      "base_value": 15050.825714,
+      "campaign_ext": "104",
+      "campaign_name": "Мастер кампаний — новинки",
+      "change_abs": 4330.714286,
+      "change_pct": 28.773932,
+      "current_value": 19381.54,
+      "direction": "up",
+      "label": "Выручка",
+      "metric": "revenue",
+      "scope": "campaign",
+      "severity": "positive",
+      "unit": "money"
+    }
+  ],
+  "meta": {
+    "attention_limit": 10,
+    "attention_total": 40,
+    "bases": [
+      {
+        "days": 2,
+        "end": "2026-03-03",
+        "key": "previous_week",
+        "kind": "range",
+        "label": "Предыдущая неделя (2–3 марта 2026)",
+        "month_label": "",
+        "short_label": "к прошлой неделе",
+        "start": "2026-03-02"
+      },
+      {
+        "days": 2,
+        "end": "2026-02-28",
+        "key": "previous_month_avg",
+        "kind": "month_avg",
+        "label": "Среднее за февраль 2026 (пересчёт на 2 дн.)",
+        "month_label": "Февраль 2026",
+        "short_label": "к среднему за февраль 2026",
+        "start": "2026-02-01"
+      }
+    ],
+    "model": "last",
+    "model_label": "Последний переход",
+    "period": {
+      "days": 2,
+      "end": "2026-03-10",
+      "is_last_completed_week": false,
+      "label": "9–10 марта 2026",
+      "preset": "week",
+      "start": "2026-03-09"
+    }
+  },
+  "paragraphs": [
+    {
+      "segments": [
+        {
+          "emphasis": null,
+          "text": "Период: 9–10 марта 2026 (сегодняшний день не учитывается). Сравнение: предыдущая неделя (2–3 марта 2026) и среднее за февраль 2026 в пересчёте на 2 дн."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": "strong",
+          "text": "Расход и трафик. "
+        },
+        {
+          "emphasis": null,
+          "text": "Расход — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "183 901 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": "; −13% к прошлой неделе (база 211 229 ₽), −9,7% к среднему за февраль 2026 (база 203 738 ₽). Показы — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "116 103"
+        },
+        {
+          "emphasis": null,
+          "text": "; −0,5% к прошлой неделе (база 116 697), +3,3% к среднему за февраль 2026 (база 112 362). Клики — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "5 169"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−21% к прошлой неделе (база 6 553)"
+        },
+        {
+          "emphasis": null,
+          "text": ", −17% к среднему за февраль 2026 (база 6 254). CTR — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "4,45%"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−21% к прошлой неделе (база 5,62%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−20% к среднему за февраль 2026 (база 5,56%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CPC — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "35,58 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": "; +10% к прошлой неделе (база 32,23 ₽), +9,2% к среднему за февраль 2026 (база 32,57 ₽)."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": "strong",
+          "text": "Поведение на сайте. "
+        },
+        {
+          "emphasis": null,
+          "text": "Визиты — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "4 029"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−21% к прошлой неделе (база 5 114)"
+        },
+        {
+          "emphasis": null,
+          "text": ", −19% к среднему за февраль 2026 (база 4 950). Отказы — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "30,9%"
+        },
+        {
+          "emphasis": null,
+          "text": "; +12% к прошлой неделе (база 27,6%), +11% к среднему за февраль 2026 (база 27,8%). Глубина — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "2,85"
+        },
+        {
+          "emphasis": null,
+          "text": "; −1,3% к прошлой неделе (база 2,89), −0,5% к среднему за февраль 2026 (база 2,87). Время на сайте — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "2 мин 29 с"
+        },
+        {
+          "emphasis": null,
+          "text": "; −1,2% к прошлой неделе (база 2 мин 31 с), −1,9% к среднему за февраль 2026 (база 2 мин 32 с)."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": "strong",
+          "text": "Конверсии и окупаемость. "
+        },
+        {
+          "emphasis": null,
+          "text": "Целевые посетители — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "119"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−24% к прошлой неделе (база 156)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−20% к среднему за февраль 2026 (база 149)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Достижения целей — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "152"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−24% к прошлой неделе (база 199)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−20% к среднему за февраль 2026 (база 191)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CR — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "3,77%"
+        },
+        {
+          "emphasis": null,
+          "text": "; −3,2% к прошлой неделе (база 3,89%), −2,3% к среднему за февраль 2026 (база 3,86%). CPA — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1 211 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": "; +14% к прошлой неделе (база 1 061 ₽), +14% к среднему за февраль 2026 (база 1 067 ₽). Выручка — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "152 235 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": "; "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−23% к прошлой неделе (база 198 595 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", −18% к среднему за февраль 2026 (база 185 711 ₽). ROAS — "
+        },
+        {
+          "emphasis": "strong",
+          "text": "83%"
+        },
+        {
+          "emphasis": null,
+          "text": "; −12% к прошлой неделе (база 94%), −9,2% к среднему за февраль 2026 (база 91%)."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": null,
+          "text": "Кампания «"
+        },
+        {
+          "emphasis": "strong",
+          "text": "Поиск — брендовые запросы"
+        },
+        {
+          "emphasis": null,
+          "text": "». Клики: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "2 012"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−26% к прошлой неделе (база 2 704)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−21% к среднему за февраль 2026 (база 2 538)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CTR: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "8,91%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−26% к прошлой неделе (база 12,00%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−26% к среднему за февраль 2026 (база 12,00%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CPC: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "36,39 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+30% к прошлой неделе (база 27,92 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+29% к среднему за февраль 2026 (база 28,14 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Визиты: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1 595"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−27% к прошлой неделе (база 2 177)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−23% к среднему за февраль 2026 (база 2 076)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Целевые посетители: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "70"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−28% к прошлой неделе (база 97)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−25% к среднему за февраль 2026 (база 93)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Достижения целей: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "89"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−28% к прошлой неделе (база 124)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−25% к среднему за февраль 2026 (база 119)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CPA: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "821 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "+35% к прошлой неделе (база 607 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "+37% к среднему за февраль 2026 (база 601 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Выручка: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "93 540 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−28% к прошлой неделе (база 130 220 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−22% к среднему за февраль 2026 (база 119 417 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". ROAS: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "128%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−26% к прошлой неделе (база 172%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−24% к среднему за февраль 2026 (база 167%)"
+        },
+        {
+          "emphasis": null,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": null,
+          "text": "Кампания «"
+        },
+        {
+          "emphasis": "strong",
+          "text": "Поиск — общие запросы"
+        },
+        {
+          "emphasis": null,
+          "text": "». Расход: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "73 728 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−25% к прошлой неделе (база 98 586 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−24% к среднему за февраль 2026 (база 96 569 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Клики: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1 848"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−22% к прошлой неделе (база 2 371)"
+        },
+        {
+          "emphasis": null,
+          "text": ", −19% к среднему за февраль 2026 (база 2 290). CTR: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "5,46%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−22% к прошлой неделе (база 7,00%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−22% к среднему за февраль 2026 (база 7,00%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Визиты: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1 389"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−22% к прошлой неделе (база 1 786)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−22% к среднему за февраль 2026 (база 1 780)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Отказы: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "40,8%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+25% к прошлой неделе (база 32,6%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+26% к среднему за февраль 2026 (база 32,3%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Целевые посетители: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "30"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−23% к прошлой неделе (база 40)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−21% к среднему за февраль 2026 (база 39)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Достижения целей: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "39"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−23% к прошлой неделе (база 51)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−21% к среднему за февраль 2026 (база 50)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Выручка: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "34 060 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−23% к прошлой неделе (база 44 127 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−22% к среднему за февраль 2026 (база 43 452 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": null,
+          "text": "Кампания «"
+        },
+        {
+          "emphasis": "strong",
+          "text": "РСЯ — ретаргетинг"
+        },
+        {
+          "emphasis": null,
+          "text": "». Расход: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "7 160 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−56% к прошлой неделе (база 16 263 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−55% к среднему за февраль 2026 (база 16 065 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Клики: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "531"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−39% к прошлой неделе (база 865)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−37% к среднему за февраль 2026 (база 843)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CTR: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1,12%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−38% к прошлой неделе (база 1,80%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "−38% к среднему за февраль 2026 (база 1,80%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CPC: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "13,48 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "−28% к прошлой неделе (база 18,80 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "−29% к среднему за февраль 2026 (база 19,05 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Визиты: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "407"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−38% к прошлой неделе (база 656)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−35% к среднему за февраль 2026 (база 628)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Целевые посетители: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "5"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−38% к прошлой неделе (база 8)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−35% к среднему за февраль 2026 (база 8)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Достижения целей: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "6"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−38% к прошлой неделе (база 10)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−35% к среднему за февраль 2026 (база 10)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CPA: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "1 105 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "−29% к прошлой неделе (база 1 550 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "−32% к среднему за февраль 2026 (база 1 613 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Выручка: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "5 253 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−37% к прошлой неделе (база 8 289 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "critical",
+          "text": "−33% к среднему за февраль 2026 (база 7 792 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". ROAS: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "73%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+44% к прошлой неделе (база 51%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+51% к среднему за февраль 2026 (база 49%)"
+        },
+        {
+          "emphasis": null,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "segments": [
+        {
+          "emphasis": null,
+          "text": "Кампания «"
+        },
+        {
+          "emphasis": "strong",
+          "text": "Мастер кампаний — новинки"
+        },
+        {
+          "emphasis": null,
+          "text": "». Расход: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "29 793 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+43% к прошлой неделе (база 20 887 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "warning",
+          "text": "+51% к среднему за февраль 2026 (база 19 687 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Клики: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "778"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+27% к прошлой неделе (база 613)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+33% к среднему за февраль 2026 (база 583)"
+        },
+        {
+          "emphasis": null,
+          "text": ". CTR: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "6,42%"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+28% к прошлой неделе (база 5,01%)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+28% к среднему за февраль 2026 (база 5,00%)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Визиты: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "638"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+29% к прошлой неделе (база 495)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+37% к среднему за февраль 2026 (база 466)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Целевые посетители: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "13"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+28% к прошлой неделе (база 10)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+35% к среднему за февраль 2026 (база 10)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Достижения целей: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "17"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+28% к прошлой неделе (база 13)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+35% к среднему за февраль 2026 (база 13)"
+        },
+        {
+          "emphasis": null,
+          "text": ". Выручка: "
+        },
+        {
+          "emphasis": "strong",
+          "text": "19 382 ₽"
+        },
+        {
+          "emphasis": null,
+          "text": " — "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+21% к прошлой неделе (база 15 960 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": ", "
+        },
+        {
+          "emphasis": "positive",
+          "text": "+29% к среднему за февраль 2026 (база 15 051 ₽)"
+        },
+        {
+          "emphasis": null,
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "text": "Требует внимания:\n— Аккаунт: Достижения целей: 152 (−24% к прошлой неделе, было 199)\n— Аккаунт: Целевые посетители: 119 (−24% к прошлой неделе, было 156)\n— Аккаунт: Выручка: 152 235 ₽ (−23% к прошлой неделе, было 198 595 ₽)\n— Аккаунт: Визиты: 4 029 (−21% к прошлой неделе, было 5 114)\n— Аккаунт: Клики: 5 169 (−21% к прошлой неделе, было 6 553)\n— Кампания «РСЯ — ретаргетинг»: Клики: 531 (−39% к прошлой неделе, было 865)\n— Кампания «РСЯ — ретаргетинг»: Достижения целей: 6 (−38% к прошлой неделе, было 10)\n— Кампания «РСЯ — ретаргетинг»: Целевые посетители: 5 (−38% к прошлой неделе, было 8)\n— Кампания «РСЯ — ретаргетинг»: Визиты: 407 (−38% к прошлой неделе, было 656)\n— Кампания «РСЯ — ретаргетинг»: Выручка: 5 253 ₽ (−37% к прошлой неделе, было 8 289 ₽)\n\nПериод: 9–10 марта 2026 (сегодняшний день не учитывается). Сравнение: предыдущая неделя (2–3 марта 2026) и среднее за февраль 2026 в пересчёте на 2 дн.\nРасход и трафик. Расход — 183 901 ₽; −13% к прошлой неделе (база 211 229 ₽), −9,7% к среднему за февраль 2026 (база 203 738 ₽). Показы — 116 103; −0,5% к прошлой неделе (база 116 697), +3,3% к среднему за февраль 2026 (база 112 362). Клики — 5 169; −21% к прошлой неделе (база 6 553), −17% к среднему за февраль 2026 (база 6 254). CTR — 4,45%; −21% к прошлой неделе (база 5,62%), −20% к среднему за февраль 2026 (база 5,56%). CPC — 35,58 ₽; +10% к прошлой неделе (база 32,23 ₽), +9,2% к среднему за февраль 2026 (база 32,57 ₽).\nПоведение на сайте. Визиты — 4 029; −21% к прошлой неделе (база 5 114), −19% к среднему за февраль 2026 (база 4 950). Отказы — 30,9%; +12% к прошлой неделе (база 27,6%), +11% к среднему за февраль 2026 (база 27,8%). Глубина — 2,85; −1,3% к прошлой неделе (база 2,89), −0,5% к среднему за февраль 2026 (база 2,87). Время на сайте — 2 мин 29 с; −1,2% к прошлой неделе (база 2 мин 31 с), −1,9% к среднему за февраль 2026 (база 2 мин 32 с).\nКонверсии и окупаемость. Целевые посетители — 119; −24% к прошлой неделе (база 156), −20% к среднему за февраль 2026 (база 149). Достижения целей — 152; −24% к прошлой неделе (база 199), −20% к среднему за февраль 2026 (база 191). CR — 3,77%; −3,2% к прошлой неделе (база 3,89%), −2,3% к среднему за февраль 2026 (база 3,86%). CPA — 1 211 ₽; +14% к прошлой неделе (база 1 061 ₽), +14% к среднему за февраль 2026 (база 1 067 ₽). Выручка — 152 235 ₽; −23% к прошлой неделе (база 198 595 ₽), −18% к среднему за февраль 2026 (база 185 711 ₽). ROAS — 83%; −12% к прошлой неделе (база 94%), −9,2% к среднему за февраль 2026 (база 91%).\nКампания «Поиск — брендовые запросы». Клики: 2 012 — −26% к прошлой неделе (база 2 704), −21% к среднему за февраль 2026 (база 2 538). CTR: 8,91% — −26% к прошлой неделе (база 12,00%), −26% к среднему за февраль 2026 (база 12,00%). CPC: 36,39 ₽ — +30% к прошлой неделе (база 27,92 ₽), +29% к среднему за февраль 2026 (база 28,14 ₽). Визиты: 1 595 — −27% к прошлой неделе (база 2 177), −23% к среднему за февраль 2026 (база 2 076). Целевые посетители: 70 — −28% к прошлой неделе (база 97), −25% к среднему за февраль 2026 (база 93). Достижения целей: 89 — −28% к прошлой неделе (база 124), −25% к среднему за февраль 2026 (база 119). CPA: 821 ₽ — +35% к прошлой неделе (база 607 ₽), +37% к среднему за февраль 2026 (база 601 ₽). Выручка: 93 540 ₽ — −28% к прошлой неделе (база 130 220 ₽), −22% к среднему за февраль 2026 (база 119 417 ₽). ROAS: 128% — −26% к прошлой неделе (база 172%), −24% к среднему за февраль 2026 (база 167%).\nКампания «Поиск — общие запросы». Расход: 73 728 ₽ — −25% к прошлой неделе (база 98 586 ₽), −24% к среднему за февраль 2026 (база 96 569 ₽). Клики: 1 848 — −22% к прошлой неделе (база 2 371), −19% к среднему за февраль 2026 (база 2 290). CTR: 5,46% — −22% к прошлой неделе (база 7,00%), −22% к среднему за февраль 2026 (база 7,00%). Визиты: 1 389 — −22% к прошлой неделе (база 1 786), −22% к среднему за февраль 2026 (база 1 780). Отказы: 40,8% — +25% к прошлой неделе (база 32,6%), +26% к среднему за февраль 2026 (база 32,3%). Целевые посетители: 30 — −23% к прошлой неделе (база 40), −21% к среднему за февраль 2026 (база 39). Достижения целей: 39 — −23% к прошлой неделе (база 51), −21% к среднему за февраль 2026 (база 50). Выручка: 34 060 ₽ — −23% к прошлой неделе (база 44 127 ₽), −22% к среднему за февраль 2026 (база 43 452 ₽).\nКампания «РСЯ — ретаргетинг». Расход: 7 160 ₽ — −56% к прошлой неделе (база 16 263 ₽), −55% к среднему за февраль 2026 (база 16 065 ₽). Клики: 531 — −39% к прошлой неделе (база 865), −37% к среднему за февраль 2026 (база 843). CTR: 1,12% — −38% к прошлой неделе (база 1,80%), −38% к среднему за февраль 2026 (база 1,80%). CPC: 13,48 ₽ — −28% к прошлой неделе (база 18,80 ₽), −29% к среднему за февраль 2026 (база 19,05 ₽). Визиты: 407 — −38% к прошлой неделе (база 656), −35% к среднему за февраль 2026 (база 628). Целевые посетители: 5 — −38% к прошлой неделе (база 8), −35% к среднему за февраль 2026 (база 8). Достижения целей: 6 — −38% к прошлой неделе (база 10), −35% к среднему за февраль 2026 (база 10). CPA: 1 105 ₽ — −29% к прошлой неделе (база 1 550 ₽), −32% к среднему за февраль 2026 (база 1 613 ₽). Выручка: 5 253 ₽ — −37% к прошлой неделе (база 8 289 ₽), −33% к среднему за февраль 2026 (база 7 792 ₽). ROAS: 73% — +44% к прошлой неделе (база 51%), +51% к среднему за февраль 2026 (база 49%).\nКампания «Мастер кампаний — новинки». Расход: 29 793 ₽ — +43% к прошлой неделе (база 20 887 ₽), +51% к среднему за февраль 2026 (база 19 687 ₽). Клики: 778 — +27% к прошлой неделе (база 613), +33% к среднему за февраль 2026 (база 583). CTR: 6,42% — +28% к прошлой неделе (база 5,01%), +28% к среднему за февраль 2026 (база 5,00%). Визиты: 638 — +29% к прошлой неделе (база 495), +37% к среднему за февраль 2026 (база 466). Целевые посетители: 13 — +28% к прошлой неделе (база 10), +35% к среднему за февраль 2026 (база 10). Достижения целей: 17 — +28% к прошлой неделе (база 13), +35% к среднему за февраль 2026 (база 13). Выручка: 19 382 ₽ — +21% к прошлой неделе (база 15 960 ₽), +29% к среднему за февраль 2026 (база 15 051 ₽)."
+}

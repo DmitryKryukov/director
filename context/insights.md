@@ -18,7 +18,7 @@
 - цифры-подтверждения;
 - короткая рекомендация, что делать.
 
-Конкретный каталог правил и их порогов — предмет технического проектирования (см. `README.md`).
+Каталог правил и порогов реализован в `backend/app/config/rules.json`: 11 правил (`zero_conversions`, `cpa_growth`, `cpa_improvement`, `ctr_drop`, `ctr_growth`, `traffic_drop`, `traffic_growth`, `cost_spike`, `cpc_growth`, `bounce_growth`, `roas_drop`), базовый порог ±20% с переопределениями по метрикам и минимальным объёмом базы. Подробная таблица — в [docs/context-updates.md](../docs/context-updates.md) § 5 и `docs/user-guide.md` § 6.
 
 ## Недельный текстовый вывод «Динамика за неделю»
 
